@@ -1,0 +1,8 @@
+{
+  "name": "Remix پاشا | فروشگاه اینترنتی",
+  "description": "پروژه فروشگاه اینترنتی پاشا، کاملاً استاتیک و آماده آپلود مستقیم در عمومی سی‌پنل (cPanel)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

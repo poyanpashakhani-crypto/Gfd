@@ -1,0 +1,60 @@
+{
+  "entities": {
+    "products": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "price": { "type": "number" }
+      }
+    },
+    "orders": {
+      "type": "object",
+      "properties": {
+        "customerName": { "type": "string" },
+        "totalPrice": { "type": "number" }
+      }
+    },
+    "banners": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" }
+      }
+    },
+    "settings": {
+      "type": "object",
+      "properties": {
+        "adminPassword": { "type": "string" }
+      }
+    }
+  },
+  "firestore": {
+    "products/{productId}": {
+      "schema": "products",
+      "allow": {
+        "read": true,
+        "write": true
+      }
+    },
+    "orders/{orderId}": {
+      "schema": "orders",
+      "allow": {
+        "read": true,
+        "write": true
+      }
+    },
+    "banners/{bannerId}": {
+      "schema": "banners",
+      "allow": {
+        "read": true,
+        "write": true
+      }
+    },
+    "settings/{settingId}": {
+      "schema": "settings",
+      "allow": {
+        "read": true,
+        "write": true
+      }
+    }
+  }
+}
